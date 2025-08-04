@@ -1,0 +1,43 @@
+#Windows Keyboard Delete Key Fix for macOS Using Karabiner-Elements FREE software
+
+This repository contains a configuration file for [Karabiner-Elements](https://karabiner-elements.pqrs.org/) that fixes the **Backspace/Delete key issue** when using **Windows keyboards** (including Logitech) on **macOS**.
+
+---
+
+## 🐞 Problem
+
+On some Windows or Logitech keyboards used with macOS:
+
+- The **Backspace key** behaves incorrectly or doesn’t work as expected.
+- The **Delete key** may act like the **End key**, especially on macOS Ventura or later.
+- This is due to key mapping mismatches between macOS and Windows layouts.
+
+---
+
+## ✅ Solution
+
+Use **Karabiner-Elements**, a powerful keyboard customizer for macOS, to remap the keys properly.
+
+This config:
+- Remaps **Backspace** and **Delete** to work as expected
+- Ensures compatibility with macOS layouts
+- Works across most Windows-based keyboards and Logitech models
+
+---
+
+## 🔧 Setup Instructions
+
+### 1. 📥 Download Karabiner-Elements
+
+Download and install it from the official site:
+
+🔗 https://karabiner-elements.pqrs.org/
+
+> Note: It works on macOS 12+ (Monterey, Ventura, Sonoma, etc.)
+
+---
+
+### 2. 🔄 Backup Your Existing Config (Optional but Recommended)
+
+```bash
+cp ~/.config/karabiner/karabiner.json ~/.config/karabiner/karabiner.json.backup
